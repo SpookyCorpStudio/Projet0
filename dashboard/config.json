@@ -1,0 +1,22 @@
+{
+  "objectif_mensuel_eur": 150,
+  "taux_cotisations": {
+    "_comment": "Taux URSSAF 2026 vérifiés le 2026-07-19 (service-public F36232). BNC 25,6 % (décret 2025-943), BIC prestations 21,2 %, BIC vente 12,3 %.",
+    "BNC": 0.256,
+    "BIC_vente": 0.123,
+    "BIC_service": 0.212
+  },
+  "categorie_fiscale_par_source": {
+    "_defaut": "BNC",
+    "_comment": "Qualification par source à confirmer (rescrit possible). Redevances marketplaces/stock + AdSense = BNC probable ; affiliation/sponsors = BIC_service.",
+    "itchio": "BNC",
+    "fab": "BNC",
+    "teepublic": "BNC",
+    "redbubble": "BNC",
+    "freepik": "BNC",
+    "adobe-stock": "BNC",
+    "youtube-adsense": "BNC",
+    "youtube-sponsor": "BIC_service",
+    "patreon": "BNC"
+  }
+}

@@ -1,0 +1,2 @@
+﻿=== Tableau de bord ù gÚnÚrÚ le 2026-07-19 ===
+Aucune donnÚe. Ajoute des lignes via log.py ou dans data/*.csv

@@ -1,0 +1,19 @@
+{
+  "titre": "demo-pipeline",
+  "resolution": [
+    1280,
+    720
+  ],
+  "fps": 24,
+  "musique": "",
+  "segments": [
+    {
+      "visuel": "assets/plan1.png",
+      "texte": "In this pack you get thirty two hand made gem sprites, ready for your game."
+    },
+    {
+      "visuel": "assets/plan2.png",
+      "texte": "And a set of animated potions. Free sample on itch dot io, link below."
+    }
+  ]
+}

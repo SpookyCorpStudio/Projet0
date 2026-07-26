@@ -1,0 +1,17 @@
+CHECKLIST UPLOAD — lot lot-demo  (générée le 2026-07-19)
+
+Adobe Stock (contributor.stock.adobe.com)
+[ ] Uploader les images puis importer adobe_stock.csv (Upload > CSV)
+[ ] Si ia_generatif=true : cocher "Created using generative AI tools" sur CHAQUE image
+    + les personnes/biens représentés sont fictifs → cocher la case dédiée
+[ ] Soumettre en "Illustration" (sauf rendu photoréaliste)
+[ ] Noter la date de soumission (modération : 1 à 8 semaines constatées en 2026)
+
+Freepik (contributor.freepik.com)
+[ ] Uploader les images (accepte le batch)
+[ ] Si ia_generatif=true : tag '_ai_generated' OBLIGATOIRE + déclarer l'outil : 
+[ ] Reporter titres/mots-clés depuis freepik.csv
+
+Rappels
+[ ] Jamais de contenu imitant une marque, un personnage ou un style d'artiste nommé
+[ ] Pas de visages réels sans autorisation ; personnes IA = fictives et déclarées

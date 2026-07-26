@@ -1,0 +1,15 @@
+{
+  "titre": "DEMO Gems & Potions 16x16",
+  "auteur": "Poupix",
+  "description": "Pack de DEMONSTRATION du pipeline. 3 gemmes + 2 potions 16x16. NE PAS PUBLIER.",
+  "prix_usd": 2.99,
+  "tags": [
+    "16x16",
+    "items",
+    "rpg"
+  ],
+  "ia": {
+    "utilisee": false,
+    "parties": []
+  }
+}
